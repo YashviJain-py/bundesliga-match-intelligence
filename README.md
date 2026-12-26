@@ -13,7 +13,7 @@ A data pipeline and dashboard for German football. It downloads every Bundesliga
 
 - **Data:** 9,792 matches (32 league-seasons × 306), 27,982 goals, 55 clubs.
 - **Completeness:** every season has 306 finished matches, except bl2 2010/11 (see the known gap below).
-- **Points check:** points rebuilt from the matches agree with OpenLigaDB's official table for all 576 club-seasons.
+- **Points check:** points rebuilt from the matches agree with OpenLigaDB's official table for all 558 club-seasons that have results. The 18 clubs of bl2 2010/11 have no results and show 0 points on both sides, so they are not checked.
 - **Elo model:** the settings were chosen on seasons 2010/11 to 2018/19 only (K = 10, home bonus = 50 points). On seasons 2019/20 to 2025/26 (4,284 matches), the Brier score is 0.6158 against 0.6505 for the baseline. Lower is better. Elo beats the baseline in all seven test seasons.
 
 ## Known limits
